@@ -21,5 +21,5 @@ A starter template for Node.js projects with ESLint, Prettier, and VS Code confi
 To run your code:
 
 ```bash
-npm start
+node src/index.js
 ```
